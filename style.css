@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Soft Gradient Background */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #d3cce3, #e9e4f0);
+}
+
+/* Main Card */
+.box {
+    width: 380px;
+    padding: 30px;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #4b2e83;
+    font-weight: 700;
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    background: #f7f6fb;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #7e57c2;
+    box-shadow: 0 0 5px rgba(126,87,194,0.4);
+}
+
+/* Flag + Dropdown box */
+.select-box {
+    display: flex;
+    align-items: center;
+    background: #f8f8ff;
+    border: 2px solid #e0dff4;
+    padding: 8px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.flag {
+    width: 40px;
+    height: 28px;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+
+/* Convert Button */
+button {
+    width: 100%;
+    padding: 14px;
+    background: #7e57c2;
+    color: #fff;
+    font-size: 17px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #6741ab;
+}
+
+/* Swap Button */
+.swap-btn {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #f3e8ff;
+    color: #7e57c2;
+    border: 2px solid #d7c7f3;
+    margin: 15px auto;
+    font-size: 24px;
+    display: block;
+    transition: 0.3s;
+}
+
+.swap-btn:hover {
+    transform: rotate(180deg);
+    background: #e6d4ff;
+}
+
+/* Result */
+#result {
+    margin-top: 15px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #4b2e83;
+}
